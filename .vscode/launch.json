@@ -14,7 +14,7 @@
           "--package=bevy_descendant_collector",
           "--example=turret",
           "--features",
-          "dev"
+          "example"
         ],
         "filter": {
           "name": "bevy_descendant_collector",

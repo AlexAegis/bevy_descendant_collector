@@ -41,7 +41,7 @@ jobs:
       - &install_alsa_and_udev
         if: ${{ vars.INSTALL_ALSA_AND_UDEV == 'true' }}
         name: install alsa and udev (linux)
-        run: sudo apt-get update; sudo apt-get install --no-install-recommends libasound2-dev libudev-dev
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libasound2-dev libudev-dev
       - name: build
         run: cargo build --locked --workspace --all-targets --all-features
   test:
@@ -120,7 +120,6 @@ jobs:
         uses: cocogitto/cocogitto-action@v4
         with:
           command: check
-          args: --from-latest-tag
   check-pages:
     runs-on: ubuntu-latest
     outputs:

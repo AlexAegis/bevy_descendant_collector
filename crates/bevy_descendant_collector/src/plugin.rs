@@ -137,7 +137,6 @@ fn collect_descendants_after_load<T: DescendantLoader + Component>(
 		};
 
 		let entity_source_root = entity_source_root_opt.unwrap_or_else(|| {
-			// TODO: Should collect non-named entities up to a depth, this is only used for these prints so it's okay.
 			let named_entity_paths = collect_named_entity_paths(entity_map_target, &name_query);
 
 			panic!(
@@ -159,7 +158,6 @@ fn collect_descendants_after_load<T: DescendantLoader + Component>(
 mod test {
 	use bevy::prelude::*;
 
-	use crate as bevy_descendant_collector;
 	use crate::*;
 
 	#[derive(Resource, Default)]
@@ -179,7 +177,6 @@ mod test {
 	}
 
 	fn setup_entities(mut commands: Commands, mut entity_subject: ResMut<EntitySubject>) {
-		println!("setup_entities");
 		let root = commands
 			.spawn(DescendantCollectorTarget::<EntityAccumulator>::new())
 			.with_children(|root_entity| {

@@ -3,6 +3,7 @@ name = "bevy_descendant_collector"
 description = "Bevy crate to collect named entities into a single component"
 version = "0.8.0"
 readme = "../../readme.md"
+exclude = ["assets/models/*.blend"]
 
 publish = true
 
@@ -17,13 +18,12 @@ license.workspace = true
 workspace = true
 
 [features]
-dev = ["bevy/dynamic_linking"]
-example = ["dev"]
+example = []
 test = []
 
 [dependencies]
-bevy_app = { workspace = true, default-features = false }
-bevy_ecs = { workspace = true, default-features = false }
+bevy_app = { workspace = true }
+bevy_ecs = { workspace = true }
 bevy_descendant_collector_derive = { version = "0.7.0", path = "../bevy_descendant_collector_derive" }
 
 [dev-dependencies]

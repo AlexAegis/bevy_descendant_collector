@@ -18,8 +18,9 @@ Running the example:
 cargo run -p bevy_descendant_collector --example turret --features example
 ```
 
-Imagine you have a [model file](/crates/bevy_descendant_collector/assets/models/simple_turret.blend) with the
-following structure in Blender:
+Imagine you have a
+[model file](https://github.com/AlexAegis/bevy_descendant_collector/blob/master/crates/bevy_descendant_collector/assets/models/simple_turret.blend)
+with the following structure in Blender:
 
 ```sh
 Collection
@@ -85,7 +86,7 @@ cargo install cargo-expand
 ```
 
 ```sh
-cargo expand --example turret
+cargo expand -p bevy_descendant_collector --example turret --features example
 ```
 
 ## Bevy Compatibility Table
