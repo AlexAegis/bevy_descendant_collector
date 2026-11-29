@@ -1,24 +1,34 @@
 ---
 name: Bug report
-about: Create a report to help us improve
-title: '[bug]'
+about: Report a bug in bevy_descendant_collector
+title: '[bug] '
 labels: bug
 assignees: AlexAegis
 ---
 
 **Describe the bug**
-A clear and concise description of what the bug is.
+A clear and concise description of the bug.
 
-**To Reproduce**
-Steps to reproduce the behavior:
+**Environment**
+- `bevy_descendant_collector` version:
+- `bevy` version:
+- `rustc` version (`rustc --version`):
+- Target platform and enabled features:
 
-1. Go to '...'
-2. Click on '....'
-3. Scroll down to '....'
-4. See error
+**Minimal reproduction**
+Provide the `EntityCollectorTarget` struct definition, `HierarchyRootPosition`
+and entity hierarchy (or a minimal code snippet) that reproduces the issue:
+
+```rust
+
+```
 
 **Expected behavior**
-A clear and concise description of what you expected to happen.
+What you expected to happen.
+
+**Actual behavior**
+What happened instead, including compiler errors, panic messages or printed
+name paths.
 
 **Additional context**
-Add any other context about the problem here.
+Any other details that help diagnose the issue.

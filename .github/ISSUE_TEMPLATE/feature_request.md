@@ -1,21 +1,25 @@
 ---
 name: Feature request
-about: Suggest an idea for this project
-title: '[feature]'
+about: Suggest an enhancement for bevy_descendant_collector
+title: '[feature] '
 labels: enhancement
 assignees: AlexAegis
 ---
 
-**Is your feature request related to a problem? Please describe.**
-A clear and concise description of what the problem is. Ex. I'm always
-frustrated when [...]
+**Problem or use case**
+Describe the Bevy hierarchy or workflow scenario that is difficult or
+unsupported today.
 
-**Describe the solution you'd like**
-A clear and concise description of what you want to happen.
+**Proposed API or behavior**
+Describe how you would like the derive macro, plugin or helper functions to
+work, with a short code sketch if helpful:
 
-**Describe alternatives you've considered**
-A clear and concise description of any alternative solutions or features
-you've considered.
+```rust
+
+```
+
+**Alternatives considered**
+Any workarounds or alternative designs you considered.
 
 **Additional context**
-Add any other context or screenshots about the feature request here.
+Any other context, links or related Bevy versions.
